@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · underivable</title>
+<meta name="robots" content="noindex">
+<script>
+  // GitHub Pages serves this page for any missing path, at any depth. Point
+  // relative links at the site root: "/<repo>/" on github.io, "/" on a custom domain.
+  (function () {
+    var root = '/';
+    if (location.hostname.endsWith('.github.io')) {
+      var first = location.pathname.split('/')[1];
+      if (first) root = '/' + first + '/';
+    }
+    document.write('<base href="' + root + '">');
+  })();
+</script>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #111111; --mid: #6b6b6b; --line: #e4e4e4; --pad: clamp(20px, 5vw, 64px); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--ink); background: #fff;
+         font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; min-height: 100vh; display: flex; flex-direction: column; }
+  a { color: inherit; }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 0 var(--pad); width: 100%; }
+  header .wrap { display: flex; align-items: center; height: 84px; }
+  .lockup { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .lockup svg { width: 26px; height: 26px; display: block; }
+  .lockup span { font-weight: 500; font-size: 22px; letter-spacing: -0.025em; line-height: 1; padding-bottom: 2px; }
+  main { flex: 1; display: flex; align-items: center; }
+  .code { font-size: 13px; color: var(--mid); display: flex; align-items: center; gap: 8px; }
+  .code::before { content: ""; width: 7px; height: 7px; background: var(--ink); display: inline-block; }
+  h1 { font-weight: 500; font-size: clamp(40px, 6vw, 80px); letter-spacing: -0.035em; line-height: 1.04; margin: 20px 0 24px; max-width: 14ch; }
+  p { color: var(--mid); font-size: clamp(18px, 1.6vw, 21px); max-width: 36ch; }
+  .home { display: inline-block; margin-top: 40px; font-size: 18px; text-decoration: none; border-bottom: 1px solid var(--ink); }
+  footer { border-top: 1px solid var(--line); }
+  footer .wrap { padding-top: 24px; padding-bottom: 40px; font-size: 13px; color: var(--mid); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="lockup" href="./" aria-label="underivable, home">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M8 90V8M18.5 90V26M29 90V44M39.5 90V62M50 90V80M60.5 90V62M71 90V44M81.5 90V26M92 90V8" fill="none" stroke="#111" stroke-width="5.775"/></svg>
+      <span>underivable</span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="code">404</div>
+    <h1>No page at this point.</h1>
+    <p>Like |x| at zero, there is nothing to derive here. The page may have moved, or the address may be mistyped.</p>
+    <a class="home" href="./">Back to the home page</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 underivable</div>
+</footer>
+
+</body>
+</html>

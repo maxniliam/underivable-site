@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maxniliam.github.io/underivable-site/sitemap.xml

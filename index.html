@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>underivable</title>
+<meta name="description" content="Underivable is a principal trading firm. Arbitrage from first principles, with our own capital.">
+<link rel="canonical" href="https://maxniliam.github.io/underivable-site/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="underivable">
+<meta property="og:title" content="underivable">
+<meta property="og:description" content="Underivable is a principal trading firm. Arbitrage from first principles, with our own capital.">
+<meta property="og:url" content="https://maxniliam.github.io/underivable-site/">
+<meta property="og:image" content="https://maxniliam.github.io/underivable-site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<!-- Before going live: self-host Inter instead of loading it from Google (privacy rules in the EU). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #111111;
+    --mid: #6b6b6b;
+    --line: #e4e4e4;
+    --slat: #d9d9d9;
+    --pad: clamp(20px, 5vw, 64px);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    color: var(--ink); background: #fff;
+    font-size: 17px; line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 0 var(--pad); }
+
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 84px; }
+  .lockup { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .lockup svg { width: 26px; height: 26px; display: block; }
+  .lockup span { font-weight: 500; font-size: 22px; letter-spacing: -0.025em; line-height: 1; padding-bottom: 2px; }
+  nav { display: flex; gap: 28px; font-size: 15px; }
+  nav a { text-decoration: none; color: var(--mid); white-space: nowrap; }
+  nav a:hover { color: var(--ink); }
+
+  .hero { padding: clamp(72px, 14vh, 160px) 0 0; }
+  .hero h1 {
+    font-weight: 500; letter-spacing: -0.035em; line-height: 1.04;
+    font-size: clamp(40px, 6.6vw, 88px); max-width: 15ch;
+  }
+  .hero p { margin-top: 28px; max-width: 34ch; font-size: clamp(18px, 1.6vw, 21px); color: var(--mid); }
+  .field { display: block; width: 100%; height: clamp(140px, 22vh, 240px); margin-top: clamp(56px, 10vh, 112px); }
+
+  section { border-top: 1px solid var(--ink); }
+  .label { font-size: 13px; color: var(--mid); padding: 20px 0 0; display: flex; align-items: center; gap: 8px; }
+  .label::before { content: ""; width: 7px; height: 7px; background: var(--ink); display: inline-block; }
+
+  .principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: 40px 0 96px; }
+  .principles div { padding: 0 32px 0 0; }
+  .principles div + div { border-left: 1px solid var(--line); padding-left: 32px; }
+  .principles .no { font-size: 13px; color: var(--mid); font-variant-numeric: tabular-nums; }
+  .principles h2 { font-weight: 500; font-size: 26px; letter-spacing: -0.02em; line-height: 1.2; margin: 48px 0 12px; }
+  .principles p { color: var(--mid); max-width: 32ch; }
+
+  .twocol { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 40px 0 104px; }
+  .twocol h2 { font-weight: 500; font-size: clamp(30px, 3.6vw, 48px); letter-spacing: -0.03em; line-height: 1.1; }
+  .twocol p { font-size: clamp(18px, 1.5vw, 20px); color: var(--mid); max-width: 36ch; }
+  .twocol p + p { margin-top: 1em; }
+
+  .notes { margin: 40px 0 104px; }
+  .entry { display: grid; grid-template-columns: 160px 1fr auto; gap: 32px; align-items: baseline;
+          padding: 24px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); text-decoration: none; }
+  .entry .date { font-size: 13px; color: var(--mid); }
+  .entry h3 { font-weight: 500; font-size: clamp(22px, 2.2vw, 28px); letter-spacing: -0.02em; line-height: 1.2; }
+  .entry p { color: var(--mid); margin-top: 6px; }
+  .entry .arrow { font-size: 22px; transition: transform .2s; }
+  .entry:hover .arrow { transform: translateX(4px); }
+
+  .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 40px 0 120px; align-items: end; }
+  .contact h2 { font-weight: 500; font-size: clamp(30px, 3.6vw, 48px); letter-spacing: -0.03em; line-height: 1.1; max-width: 16ch; }
+  .contact .mail { font-size: clamp(20px, 2vw, 26px); letter-spacing: -0.015em; }
+  .contact .mail a { text-decoration: none; border-bottom: 1px solid var(--ink); }
+  .contact .note { color: var(--mid); margin-top: 8px; font-size: 15px; }
+
+  footer { border-top: 1px solid var(--line); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 32px; padding-top: 24px; padding-bottom: 40px; font-size: 13px; color: var(--mid); }
+  footer p { max-width: 70ch; }
+
+  @media (max-width: 760px) {
+    nav { gap: 18px; }
+    nav .wide { display: none; }
+    .twocol { grid-template-columns: 1fr; gap: 16px; margin-bottom: 72px; }
+    .entry { grid-template-columns: 1fr; gap: 6px; }
+    .principles { grid-template-columns: 1fr; margin-bottom: 64px; }
+    .principles div, .principles div + div { border-left: none; padding: 0; }
+    .principles div + div { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 20px; }
+    .principles h2 { margin-top: 20px; }
+    .contact { grid-template-columns: 1fr; margin-bottom: 80px; }
+    footer .wrap { flex-direction: column; gap: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="lockup" href="#" aria-label="underivable, home">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M8 90V8M18.5 90V26M29 90V44M39.5 90V62M50 90V80M60.5 90V62M71 90V44M81.5 90V26M92 90V8" fill="none" stroke="#111" stroke-width="5.775"/></svg>
+      <span>underivable</span>
+    </a>
+    <nav>
+      <a class="wide" href="#approach">Approach</a>
+      <a href="#notes">Notes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <h1>Arbitrage from first principles.</h1>
+      <p>Underivable is a principal trading firm. A small team works out what prices must be, and trades the gap with its own capital.</p>
+    </div>
+    <canvas class="field" aria-hidden="true"></canvas>
+  </div>
+
+  <section id="approach">
+    <div class="wrap">
+      <div class="label">Approach</div>
+      <div class="principles">
+        <div>
+          <div class="no">01</div>
+          <h2>From the ground up</h2>
+          <p>We work every trade out from what must hold, not from what others assume.</p>
+        </div>
+        <div>
+          <div class="no">02</div>
+          <h2>Arbitrage, not prediction</h2>
+          <p>We look for prices out of line with what they must be worth. We do not bet on where markets go next.</p>
+        </div>
+        <div>
+          <div class="no">03</div>
+          <h2>Our own capital</h2>
+          <p>Every position is ours. We answer to no investors, so we can wait for the trades we believe in.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="name">
+    <div class="wrap">
+      <div class="label">The name</div>
+      <div class="twocol">
+        <h2>Why underivable</h2>
+        <div>
+          <p>Draw the graph of |x|. It is continuous everywhere, yet at zero it has a corner, and no slope can be derived there.</p>
+          <p>Our mark is that graph, drawn in bars. It is the point where the usual tools stop working, and where we like to start.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="label">Notes</div>
+      <div class="notes">
+        <a class="entry" href="notes/right-about-the-value.html">
+          <span class="date">December 2026</span>
+          <div>
+            <h3>Right about the value</h3>
+            <p>Royal Dutch, Shell, and why an arbitrage needs more than a correct price.</p>
+          </div>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="label">Contact</div>
+      <div class="contact">
+        <h2>For counterparties, brokers and banks.</h2>
+        <div>
+          <!-- Replace with the real address once the domain is set. -->
+          <div class="mail"><a href="#contact">email address to follow</a></div>
+          <div class="note">We do not accept investment from third parties.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 underivable</span>
+    <p>Underivable trades only its own capital. It does not provide investment services, manage money for others or solicit investors. Nothing on this site is an offer or a recommendation.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  // A wide field of slats in the shape of the mark: heights follow |x|, the
+  // lowest slat (the corner) is drawn in ink. It drifts slowly; static if the
+  // visitor prefers reduced motion.
+  const cv = document.querySelector('.field');
+  const ctx = cv.getContext('2d');
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W, H, n, gap, bw, dpr;
+
+  function size() {
+    dpr = window.devicePixelRatio || 1;
+    W = cv.clientWidth; H = cv.clientHeight;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    gap = W < 600 ? 9 : 12;
+    n = Math.floor(W / gap) | 1;            // odd, so one slat sits on the corner
+    bw = Math.max(2, gap * 0.42);
+  }
+
+  function draw(t) {
+    ctx.clearRect(0, 0, W, H);
+    const mid = (n - 1) / 2;
+    const shift = still ? 0 : Math.sin(t / 9000) * 0.18;   // the corner wanders a little
+    let lowest = 0, lowY = -1;
+    const xs = [];
+    for (let i = 0; i < n; i++) {
+      const u = (i - mid) / mid - shift;
+      const ripple = still ? 0 : Math.sin(t / 1600 + i * 0.35) * 0.025;
+      const h = H * (0.08 + 0.92 * Math.min(1, Math.abs(u) + Math.abs(ripple)));
+      xs.push([i * gap + (W - (n - 1) * gap) / 2, h]);
+      if (lowY < 0 || h < lowY) { lowY = h; lowest = i; }
+    }
+    xs.forEach(([x, h], i) => {
+      ctx.fillStyle = i === lowest ? '#111111' : '#d9d9d9';
+      ctx.fillRect(x - bw / 2, H - h, bw, h);
+    });
+    if (!still) requestAnimationFrame(draw);
+  }
+
+  size();
+  window.addEventListener('resize', () => { size(); if (still) draw(0); });
+  still ? draw(0) : requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>

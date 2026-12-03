@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Right about the value · underivable</title>
+<meta name="description" content="Royal Dutch, Shell, and why an arbitrage needs more than a correct price.">
+<link rel="canonical" href="https://maxniliam.github.io/underivable-site/notes/right-about-the-value.html">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="underivable">
+<meta property="og:title" content="Right about the value">
+<meta property="og:description" content="Royal Dutch, Shell, and why an arbitrage needs more than a correct price.">
+<meta property="og:url" content="https://maxniliam.github.io/underivable-site/notes/right-about-the-value.html">
+<meta property="og:image" content="https://maxniliam.github.io/underivable-site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+<!-- Before going live: self-host Inter instead of loading it from Google (privacy rules in the EU). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #111111; --mid: #6b6b6b; --line: #e4e4e4; --pad: clamp(20px, 5vw, 64px); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--ink); background: #fff;
+         font-size: 18px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 0 var(--pad); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 84px; }
+  .lockup { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .lockup svg { width: 26px; height: 26px; display: block; }
+  .lockup span { font-weight: 500; font-size: 22px; letter-spacing: -0.025em; line-height: 1; padding-bottom: 2px; }
+  nav { display: flex; gap: 28px; font-size: 15px; }
+  nav a { text-decoration: none; color: var(--mid); white-space: nowrap; }
+  nav a:hover { color: var(--ink); }
+
+  article { max-width: 680px; margin: clamp(56px, 10vh, 120px) auto 120px; padding: 0 var(--pad); box-sizing: content-box; }
+  .meta { font-size: 13px; color: var(--mid); display: flex; align-items: center; gap: 8px; }
+  .meta::before { content: ""; width: 7px; height: 7px; background: var(--ink); display: inline-block; }
+  h1 { font-weight: 500; font-size: clamp(36px, 5vw, 56px); letter-spacing: -0.035em; line-height: 1.08; margin: 20px 0 16px; }
+  .dek { font-size: 21px; color: var(--mid); line-height: 1.5; margin-bottom: 56px; }
+  article p { margin-bottom: 1.2em; }
+  h2 { font-weight: 500; font-size: 22px; letter-spacing: -0.015em; margin: 48px 0 16px; }
+  ol { margin: 0 0 1.2em 1.2em; }
+  ol li { margin-bottom: 0.8em; padding-left: 0.3em; }
+  ol li b { font-weight: 500; }
+  .question { border-top: 1px solid var(--ink); margin-top: 48px; padding-top: 20px; }
+  .question b { font-weight: 500; }
+  .sources { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 20px; font-size: 14px; color: var(--mid); }
+  .sources p { margin-bottom: 0.6em; }
+  footer { border-top: 1px solid var(--line); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 32px; padding-top: 24px; padding-bottom: 40px; font-size: 13px; color: var(--mid); }
+  footer p { max-width: 70ch; }
+  @media (max-width: 760px) {
+    nav { gap: 18px; }
+    nav .wide { display: none; }
+    footer .wrap { flex-direction: column; gap: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="lockup" href="../index.html" aria-label="underivable, home">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M8 90V8M18.5 90V26M29 90V44M39.5 90V62M50 90V80M60.5 90V62M71 90V44M81.5 90V26M92 90V8" fill="none" stroke="#111" stroke-width="5.775"/></svg>
+      <span>underivable</span>
+    </a>
+    <nav>
+      <a class="wide" href="../index.html#approach">Approach</a>
+      <a href="../index.html#notes">Notes</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+  <div class="meta">Note · December 2026</div>
+  <h1>Right about the value</h1>
+  <p class="dek">Royal Dutch, Shell, and why an arbitrage needs more than a correct price.</p>
+
+  <p>In 1907 two oil companies, Royal Dutch Petroleum in the Netherlands and Shell Transport and Trading in Britain, combined their businesses but kept both companies and both listings. The group's net income was split by a fixed rule: 60 percent to Royal Dutch, 40 percent to Shell. For almost a century the two shares were claims on one stream of income, cut in a set ratio.</p>
+
+  <p>From first principles, the rest follows. If one claim always receives one and a half times the income of the other, it must be worth one and a half times as much. Any other ratio means two prices for the same thing.</p>
+
+  <p>The market did not agree. Royal Dutch traded in Amsterdam and, through receipts, in New York; Shell traded in London. The ratio of their values drifted. From 1980 to 1995 the average gap from parity was about 9.5 percent, and from 1996 to 2002 it was still about 8.5 percent. Researchers found that each share tended to move with the market where it traded most, and pointed to the different ways dividends were taxed for different investors. None of that changes the income either share receives. It only changes what people were willing to pay for it.</p>
+
+  <h2>The trade</h2>
+
+  <p>The trade looks simple: sell the expensive share, buy the cheap one, and wait for the gap to close. Oil prices, the group's fortunes and the stock market cancel out. What remains is the gap. Practitioners called it the classic European arbitrage trade.</p>
+
+  <p>In 1997 Royal Dutch stood about 8 percent above parity. Long-Term Capital Management held a position of about 2.3 billion dollars, short Royal Dutch and long Shell, expecting a change in British tax law to remove much of the reason for the discount. In the early months of 1998 the premium began to rise. In the crisis of that summer it went above 17 percent at times.</p>
+
+  <p>Nothing in the reasoning had changed. The split was still 60 to 40, and the position was now more attractive than when it was opened. The loss on this one trade was bearable. But in August 1998 the fund lost 44 percent of its capital, because nearly all its positions, unrelated on paper, lost money at the same time. A letter asking investors for more capital was on the internet within minutes. Anything the fund was thought to hold could only be sold at fire-sale prices. The fund could not wait.</p>
+
+  <p>The premium did vanish, in the spring of 2001. In 2005 the two companies became one, and the question disappeared with them.</p>
+
+  <h2>Three lessons</h2>
+
+  <ol>
+    <li><b>Being right about value is not the same as being paid.</b> The contract fixed the ratio of incomes. It did not fix a day on which the prices had to agree. Without that day, a gap can stay open longer than any holder can wait.</li>
+    <li><b>A position is sized for the worst path, not the expected end.</b> A trade that is certain to converge in the end can still finish its holder first.</li>
+    <li><b>Know who else is in the trade.</b> This pair had been studied in the academic literature since 1990 and was widely held. When many holders have to sell at once, even a sure thing moves the wrong way.</li>
+  </ol>
+
+  <p class="question"><b>A question for the reader.</b> The fund was right about the value, and the gap did close. What is the smallest set of things it would have needed to collect the profit?</p>
+
+  <div class="sources">
+    <p>Sources</p>
+    <p>Donald MacKenzie, <i>An Engine, Not a Camera: How Financial Models Shape Markets</i>, MIT Press, 2006, chapter 8.</p>
+    <p>Jaideep Bedi, Anthony Richards and Paul Tennant, “The Characteristics and Trading Behaviour of Dual-Listed Companies”, Reserve Bank of Australia, Research Discussion Paper 2003-06.</p>
+    <p>Kenneth Froot and Emil Dabora, “How are stock prices affected by the location of trade?”, <i>Journal of Financial Economics</i> 53 (1999), 189–216.</p>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 underivable</span>
+    <p>Underivable trades only its own capital. It does not provide investment services, manage money for others or solicit investors. Nothing on this site is an offer or a recommendation.</p>
+  </div>
+</footer>
+
+</body>
+</html>

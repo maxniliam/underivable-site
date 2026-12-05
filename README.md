@@ -24,6 +24,5 @@ Copy `notes/right-about-the-value/` to `notes/<new-slug>/`, edit `index.html` (t
 
 ## Before going live
 
-- Real email address in the Contact section of `index.html`
 - Self-host the Inter font instead of loading it from Google
 - A lawyer reads the footer text
